@@ -1,5 +1,8 @@
 # SlayTheCraft
 
+## 警告：由于作者现实阻力，以及项目开发艰难，本项目现已处于半弃坑状态。
+
+
 # 这是什么？
 SlayTheCraft，方块尖塔，旨在把《杀戮尖塔》式的**回合制Rouge卡牌战斗**搬进 Minecraft 的 NeoForge 模组。
 
